@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Element Showcase</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 Interactive Element Showcase</h1>
+        
+        <div class="showcase-grid">
+            <!-- Card 1: Button Effects -->
+            <div class="card">
+                <h2>🎨 Part 1: CSS Animations</h2>
+                <p style="color: rgba(255,255,255,0.8); margin-bottom: 1rem;">
+                    Pure CSS transitions and keyframe animations
+                </p>
+                <button class="btn btn-primary">Hover Me!</button>
+                <button class="btn btn-secondary">Try This Too!</button>
+                <div class="floating-box"></div>
+            </div>
+
+            <!-- Card 2: JavaScript Functions -->
+            <div class="card">
+                <h2>📚 Part 2: JavaScript Functions</h2>
+                <p style="color: rgba(255,255,255,0.8); margin-bottom: 1rem;">
+                    Functions with parameters, return values & scope
+                </p>
+                <button class="btn btn-primary" onclick="demonstrateScope()">Test Scope</button>
+                <button class="btn btn-secondary" onclick="calculateAndDisplay()">Calculate</button>
+                <div class="status" id="scopeStatus"></div>
+            </div>
+
+            <!-- Card 3: Combined Effects -->
+            <div class="card">
+                <h2>🎬 Part 3: CSS + JavaScript</h2>
+                <p style="color: rgba(255,255,255,0.8); margin-bottom: 1rem;">
+                    Dynamic animations triggered by JavaScript
+                </p>
+                <button class="btn btn-primary" onclick="triggerSlideAnimation()">Slide Animation</button>
+                <button class="btn btn-secondary" onclick="toggleModal()">Show Modal</button>
+                <div class="slide-box" id="slideBox"></div>
+            </div>
+
+            <!-- Card 4: Interactive Controls -->
+            <div class="card">
+                <h2>🎮 Interactive Controls</h2>
+                <p style="color: rgba(255,255,255,0.8); margin-bottom: 1rem;">
+                    Click and interact with these elements
+                </p>
+                
+                <!-- Flip Card -->
+                <div class="flip-container">
+                    <div class="flip-card" id="flipCard" onclick="flipCard()">
+                        <div class="card-face card-front">Click to Flip!</div>
+                        <div class="card-face card-back">Flipped! 🎉</div>
+                    </div>
+                </div>
+
+                <!-- Loading Control -->
+                <div class="loading-container">
+                    <button class="btn btn-primary" onclick="toggleLoading()">Toggle Loading</button>
+                    <div class="spinner" id="spinner"></div>
+                    <div class="status" id="loadingStatus">Ready</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress Bar Section -->
+        <div class="card">
+            <h2>📊 Progress Animation</h2>
+            <div class="controls">
+                <button class="btn btn-primary" onclick="startProgress()">Start Progress</button>
+                <button class="btn btn-secondary" onclick="resetProgress()">Reset</button>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <div class="status" id="progressStatus">Progress: 0%</div>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="toggleModal()">&times;</span>
+            <h2>🎉 Dynamic Modal</h2>
+            <p>This modal was triggered by JavaScript and animated with CSS transitions!</p>
+            <p>It demonstrates the perfect combination of both technologies.</p>
+            <button class="btn btn-primary" onclick="toggleModal()">Close Modal</button>
+        </div>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
